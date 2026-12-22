@@ -1,23 +1,25 @@
-# UPBank - Aplicație Bancară (Desktop GUI)
+# UPBank - Banking Application (Desktop GUI)
 
-Aplicație bancară cu interfață grafică realizată în Python (Tkinter) și bază de date locală SQLite, care simulează operațiunile esențiale ale unui cont digital.
+Banking application with a graphical user interface built in Python (Tkinter) and a local SQLite database, simulating the essential operations of a digital account.
 
-## Funcționalități
-* Autentificare și înregistrare: creare cont nou și conectare securizată pe bază de username și PIN din 4 cifre.
-* Panou principal (Dashboard): afișarea soldului principal în RON și a portofelelor valutare.
-* Depunere și retragere: gestionarea numerarului în contul principal, cu confirmare prin PIN pentru sume mai mari de 100 RON.
-* Transfer bancar multi-valută: transferuri în RON sau valută între utilizatorii înregistrați.
-* Schimb valutar: cumpărare de valută (EUR, GBP, USD, CHF) folosind fondurile din contul RON.
-* Istoric tranzacții: tabel detaliat cu toate operațiunile efectuate, data și suma.
+## Features
 
-## Tehnologii folosite
-* Python 3 (fără biblioteci externe necesare)
-* Tkinter (interfață grafică)
-* SQLite3 (bază de date locală)
+- Authentication and registration: creating a new account and secure login using a username and a 4-digit PIN.
+- Main Dashboard: displaying the main balance in RON and the foreign currency wallets.
+- Deposit and withdrawal: managing cash in the main account, with PIN confirmation for amounts over 100 RON.
+- Multi-currency bank transfer: transfers in RON or foreign currency between registered users.
+- Currency exchange: buying foreign currency (EUR, GBP, USD, CHF) using funds from the RON account.
+- Transaction history: detailed table with all completed operations, date, and amount.
 
-## Cum se pornește aplicația
-1. Descarcă sau clonează acest repository.
-2. Rulează fișierul principal (nu necesită instalarea niciunui pachet suplimentar):
-   ```bash
-   python aplicatie.py
-  ```
+## Technologies Used
+
+- Python 3 (no external libraries required)
+- Tkinter (graphical user interface)
+- SQLite3 (local database)
+
+## How to Run the Application
+
+1. Download or clone this repository.
+2. Run the main file (no additional package installation required):
+```bash
+python aplicatie.py
